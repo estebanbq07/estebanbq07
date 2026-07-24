@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Esteban Bogantes Quesada</h1>
+<h1 align="center">Hi, I'm Esteban Bogantes Quesada</h1>
 <h3 align="center">Software Engineering Student | Full-Stack Developer | Building Personal Projects</h3>
 
 <p align="center">
