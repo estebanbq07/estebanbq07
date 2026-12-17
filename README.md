@@ -66,7 +66,7 @@ Web project built with React and Vite, deployed on Vercel.
 
 - **Universidad Técnica Nacional** — Diploma in Software Engineering (2025–2026)
 - **Colegio Técnico Profesional Bolívar** — Technical Diploma in Business Informatics (2024)
-- **Bachelor's in Software Engineering** — planned start in 2027
+- **Bachelor's in Software Engineering** — (2027-present)
 
 ### Cisco Networking Academy — completed courses
 
