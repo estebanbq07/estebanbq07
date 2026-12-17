@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Esteban Bogantes Quesada 👋</h1>
-<p align="center"><strong>Junior Software Developer · Full-Stack Development · Software Engineering Diploma</strong></p>
+<p align="center"><strong>Junior Software Developer · Full-Stack Development · Software Engineering </strong></p>
 <p align="center">Costa Rica · Java · C# / .NET · React · TypeScript</p>
 
 <p align="center">
