@@ -1,96 +1,92 @@
-<h1 align="center">Hi, I'm Esteban Bogantes Quesada</h1>
-<h3 align="center">Software Engineering Student | Full-Stack Developer | Building Personal Projects</h3>
+<h1 align="center">Hi, I'm Esteban Bogantes Quesada 👋</h1>
+<p align="center"><strong>Junior Software Developer · Full-Stack Development · Software Engineering Diploma</strong></p>
+<p align="center">Costa Rica · Java · C# / .NET · React · TypeScript</p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=estebanbq07&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views" />
-  <a href="https://github.com/estebanbq07?tab=followers">
-    <img src="https://img.shields.io/github/followers/estebanbq07?label=Follow&style=social" alt="followers" />
-  </a>
+  <a href="https://www.linkedin.com/in/esteban-bogantes-143b90340/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:estebanbq07@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://github.com/estebanbq07?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Portfolio-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub portfolio"/></a>
 </p>
 
----
+## About me
 
-### 👨‍💻 About Me
+I'm a junior software developer from Costa Rica with a **Diploma in Software Engineering** from Universidad Técnica Nacional (UTN), completed in 2026. I plan to continue my bachelor's degree in Software Engineering in 2027.
 
-- 🎓 Software Engineering student at **National Technical University** (Costa Rica)
-- 🌱 Currently learning **C#, TypeScript, CSS, and .NET Framework**
-- 🚀 Currently building **[chemastyle](https://chema-style.vercel.app/)**
-- 🔐 Interested in Software and Web Development
-- 💬 Ask me about full-stack development, .NET, and web projects
+- I build full-stack applications using Java, C#, ASP.NET Core, React, TypeScript, SQL and REST APIs.
+- I completed a web development internship at **TradeStation** (Oct–Dec 2024), where I developed an internal website, and an IT internship at **TECNOWA** (Sep 2023).
+- I contribute to open-source software through **GrantFox**, with merged pull requests involving frontend accessibility, backend security, smart contracts and SDK documentation.
+- Languages: Spanish and English (B2).
+- Interested in junior software engineering and full-stack development opportunities.
 
----
+## Open-source contributions
 
-### 🚀 Current Project
+Selected merged pull requests authored by me. These contributions cover practical development work in collaborative repositories.
 
-<a href="https://chema-style.vercel.app/">
-  <img align="left" src="https://img.shields.io/badge/chemastyle-Visit%20Site-0e75b6?style=for-the-badge&logo=vercel&logoColor=white" alt="chemastyle" />
-</a>
+| Project | Contribution | Pull request |
+| :--- | :--- | :--- |
+| **NbS Bond Protocol** | Improved smart contract registry storage and constant-time hash lookup using Rust / Soroban. | [#127](https://github.com/nbs-bond/nbs-bond-protocol/pull/127) |
+| **Teclia Academy** | Added time-limited signed links for paid content and contributed to Stripe Elements payment tokenization and database fixtures. | [#80](https://github.com/Teclia-Academy/Teclia-Academy/pull/80) · [#43](https://github.com/Teclia-Academy/Teclia-Academy/pull/43) · [#25](https://github.com/Teclia-Academy/Teclia-Academy/pull/25) |
+| **Stellar Legit Escrow** | Implemented a user profile page displaying on-chain reputation, escrow statistics and address verification. | [#1459](https://github.com/Stellar-legit-escrow/stellar-legit-escrow/pull/1459) |
+| **TalentTrust** | Improved dialog accessibility with keyboard focus trapping and Escape-key handling. | [#475](https://github.com/Talenttrust/Talenttrust-Frontend/pull/475) |
+| **Alian Structure Contracts** | Implemented checked arithmetic utilities for shared contract code. | [#28](https://github.com/SourceXXL/alian_structure-contracts/pull/28) |
+| **Stellar PocketPay SDK** | Documented local SDK integration and consumption for mobile development. | [#266](https://github.com/Stellar-PocketPay/pocketpay-sdk/pull/266) |
 
-<br clear="left" />
+## Selected projects
 
-🔗 **chemastyle** — [https://chema-style.vercel.app/](https://chema-style.vercel.app/)
+### [Gestión de Citas](https://github.com/estebanbq07/Gestion_Citas) — Barbershop appointment system
+Academic full-stack application for managing services, barbers, schedules, availability and appointments.
 
----
+**Stack:** React · Vite · Tailwind CSS · Node.js · Express · TypeScript · Prisma · MySQL
 
-### 📫 Contact
+### [WebProyect](https://github.com/estebanbq07/WebProyect) — Fleet management system
+Collaborative university project with a layered software architecture, a web frontend and an ASP.NET Core API backed by SQL Server.
 
-<p align="left">
-  <a href="mailto:estebanbq07@gmail.com">
-    <img src="https://img.shields.io/badge/Email-estebanbq07%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="email" />
-  </a>
-</p>
+**Stack:** C# · ASP.NET Core · SQL Server · REST API · Layered architecture
 
----
+### [Chema Style](https://github.com/estebanbq07/Chema_Style) — Web application
+Web project built with React and Vite, deployed on Vercel.
 
-### 🎓 Courses Completed
+**Stack:** React · JavaScript · Vite · Vercel
 
-- 📊 ISW-0126 · Introducción a la Ciencia de Datos
-- 🌐 Getting Started with Cisco Packet Tracer
-- 🔌 ISW-01-25 · Introducción al Internet de las Cosas y Transformación Digital
-- 🌍 Exploring Networking with Cisco Packet Tracer
-- 🖧 CCNA · Cisco Certified Network Associate
+[![Live site](https://img.shields.io/badge/Live%20demo-Chema%20Style-2563EB?style=flat-square&logo=vercel&logoColor=white)](https://chema-style.vercel.app/)
 
----
+## Tech stack
 
-### 💻 Languages & Tools
+| Area | Technologies |
+| :--- | :--- |
+| **Languages** | <img src="https://skillicons.dev/icons?i=java,cs,ts,js,python" alt="Java, C#, TypeScript, JavaScript, Python" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,react,vite,tailwind" alt="HTML, CSS, React, Vite, Tailwind CSS" /> |
+| **Backend & APIs** | <img src="https://skillicons.dev/icons?i=dotnet,nodejs,express,prisma" alt=".NET, Node.js, Express, Prisma" /> |
+| **Databases** | <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" /> <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" /> |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,vercel,linux" alt="Git, GitHub, VS Code, Visual Studio, Vercel, Linux" /> |
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,js,css,html,react,git,github,vscode&theme=dark" alt="tech stack" />
-</p>
+**Additional knowledge:** REST API design, layered architecture, object-oriented programming, Power BI, ETL and data analysis. Open-source contributions also include Rust / Soroban contract development.
 
----
+## Education & professional development
 
-### 📊 GitHub Stats
+- **Universidad Técnica Nacional** — Diploma in Software Engineering (2025–2026)
+- **Colegio Técnico Profesional Bolívar** — Technical Diploma in Business Informatics (2024)
+- **Bachelor's in Software Engineering** — planned start in 2027
 
-<p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=estebanbq07&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=estebanbq07&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
-</p>
+### Cisco Networking Academy — completed courses
 
-### 🔥 GitHub Streak
+- Data Science Essentials with Python (2026)
+- Introduction to Data Science (2026)
+- Introduction to IoT and Digital Transformation (2025)
+- CCNA: Switching, Routing, and Wireless Essentials (2025)
+- CCNA: Introduction to Networks (2024)
+- NDG Linux Unhatched (2024)
+- IT Essentials (2022)
+- Getting Started with Cisco Packet Tracer
+- Exploring Networking with Cisco Packet Tracer
 
-<p align="left">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=estebanbq07&theme=radical&hide_border=true" alt="GitHub Streak" />
-</p>
-
-### 📈 Contribution Graph
-
-<p align="left">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=estebanbq07&theme=redical&hide_border=true" alt="Contribution Graph" />
-</p>
-
-### 🏆 GitHub Trophies
-
-<p align="left">
-  <img src="https://github-profile-trophy.vercel.app/?username=estebanbq07&theme=radical&no-frame=true&row=1&column=7" alt="GitHub Trophies" />
-</p>
-
----
-
-### ⚡ Fun Fact
-
-I enjoy building projects that solve real-world problems while continuously learning new technologies.
+## GitHub activity
 
 <p align="center">
-  <i>Thanks for stopping by! ⭐ from a project you find interesting is always appreciated.</i>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=estebanbq07&theme=github_dark" alt="GitHub contribution summary" />
 </p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=estebanbq07&theme=github-dark&hide_border=true" alt="GitHub contribution streak" />
+</p>
+
+<p align="center"><a href="https://github.com/estebanbq07?tab=repositories">Explore my repositories</a> · <a href="https://www.linkedin.com/in/esteban-bogantes-143b90340/">Connect on LinkedIn</a></p>
