@@ -43,6 +43,11 @@ Collaborative university project with a layered software architecture, a web fro
 
 **Stack:** C# · ASP.NET Core · SQL Server · REST API · Layered architecture
 
+### [CondoGest](https://github.com/LuisD-Dev/CondoGest_ISW524) — Condominium management system
+Collaborative university project for the Software Architecture Design course (ISW-524). The desktop application manages properties, owners and residents, invoices and payments, common-area reservations, QR-based visitor registration, reporting, access roles and audit records.
+
+**Stack:** C# · .NET Framework 4.8 · WinForms · ADO.NET · SQL Server
+
 ### [Chema Style](https://github.com/estebanbq07/Chema_Style) — Web application
 Web project built with React and Vite, deployed on Vercel.
 
